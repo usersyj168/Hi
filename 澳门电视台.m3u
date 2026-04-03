@@ -1,0 +1,5 @@
+#EXTM3U
+#EXTINF:-1 tvg-logo="E:\\logo\\AS.png" group-title="澳门广播电视",澳视葡文
+https://live5.tdm.com.mo/ch2/ch2.live/chunklist_w311790137.m3u8
+#EXTINF:-1 tvg-logo="E:\\logo\\AMZX.png" group-title="澳门广播电视",澳门资讯
+https://live5.tdm.com.mo/ch5/info_ch5.live/chunklist_w1281385148.m3u8
